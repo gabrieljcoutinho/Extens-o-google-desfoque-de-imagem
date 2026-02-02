@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 200px; padding: 10px; font-family: sans-serif; }
+    .senha-display { font-weight: bold; color: red; font-size: 1.2em; margin-bottom: 10px; }
+    input { width: 100%; margin-bottom: 10px; }
+    button { width: 100%; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div id="status-area">
+    <p>O modo está: <span id="status-text">OFF</span></p>
+    <button id="btn-toggle">ATIVAR</button>
+  </div>
+
+  <div id="lock-area" style="display:none;">
+    <p>Para desativar, digite a senha:</p>
+    <div class="senha-display" id="current-password"></div>
+    <input type="text" id="input-password" placeholder="Digite aqui...">
+    <button id="btn-unlock">DESATIVAR</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

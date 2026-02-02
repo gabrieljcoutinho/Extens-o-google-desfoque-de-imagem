@@ -1,0 +1,15 @@
+/* Só desfoca se a classe 'stealth-active' estiver no body */
+body.stealth-active img,
+body.stealth-active video,
+body.stealth-active iframe {
+    filter: blur(20px) grayscale(100%);
+    transition: filter 0.3s ease;
+    cursor: help;
+}
+
+/* Revela ao passar o mouse */
+body.stealth-active img:hover,
+body.stealth-active video:hover,
+body.stealth-active iframe:hover {
+    filter: blur(0px) grayscale(0%);
+}

@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Ocultar Imagens",
+  "version": "2.0",
+  "permissions": ["storage", "activeTab"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ]
+}
